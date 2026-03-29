@@ -53,11 +53,11 @@ public class MyController {
 			return "login";
 		}
 	}
-	
+
 	@GetMapping("/logout")
 	public String logout(HttpServletRequest request) {
-		HttpSession session=request.getSession(false);
-		if(session!=null) {
+		HttpSession session = request.getSession(false);
+		if (session != null) {
 			session.invalidate();
 		}
 		return "redirect:/loginPage";

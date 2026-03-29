@@ -8,7 +8,7 @@ import com.rohit.main.repositories.UserRepository;
 
 @Service
 public class UserServiceImpl implements UserService {
-	
+
 	@Autowired
 	private UserRepository userRepository;
 
@@ -25,10 +25,10 @@ public class UserServiceImpl implements UserService {
 
 	@Override
 	public User loginUser(String email, String password) {
-		User validUser=userRepository.findByEmail(email);
-		if (validUser!=null && validUser.getPassword().equals(password)) {
+		User validUser = userRepository.findByEmail(email);
+		if (validUser != null && validUser.getPassword().equals(password)) {
 			return validUser;
 		}
-			return null;
+		return null;
 	}
 }
